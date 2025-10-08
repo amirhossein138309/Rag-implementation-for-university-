@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+pymongo[srv]
+python-dotenv
+sentence-transformers
+faiss-cpu
+langdetect
+openai
+tqdm
+pandas
+bs4
+async_timeout
